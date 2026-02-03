@@ -1,0 +1,11 @@
+# This file is used to build the infrastructure for a deployment.
+# After editing something here, apply the changes on the Diploi dashboard.
+# For more information, see https://diploi.com/yaml
+
+diploiVersion: v1.0
+components:
+  - name: Next
+    identifier: next
+    folder: /
+    package: https://github.com/diploi/component-nextjs#v16.1.2-ports
+addons: []
